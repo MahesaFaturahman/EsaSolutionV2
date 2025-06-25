@@ -1,0 +1,37 @@
+{
+  "welcome": "Welcome to our application!",
+  "about": {
+    "title": "About Us",
+    "description": "Learn more about our company and values."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Get in touch with us through the following channels."
+  },
+  "footer": {
+    "copyright": "© 2023 Your Company. All rights reserved."
+  },
+  "header": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Your Success Starts Here",
+    "subtitle": "We provide the best solutions for your business."
+  },
+  "portfolio": {
+    "title": "Our Work",
+    "description": "Check out our latest projects and case studies."
+  },
+  "services": {
+    "title": "Our Services",
+    "description": "Discover the services we offer to help you succeed."
+  },
+  "shared": {
+    "loading": "Loading...",
+    "error": "An error occurred. Please try again later."
+  }
+}

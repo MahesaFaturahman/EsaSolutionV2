@@ -1,0 +1,19 @@
+{
+  "name": "esa-solution",
+  "version": "1.0.0",
+  "description": "The ESA Solution is a full-stack application consisting of a frontend built with Angular and a backend developed in Go. This project is structured to facilitate the development of a modern web application with a clear separation of concerns between the client and server.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@angular/common": "^20.0.4",
+    "@angular/compiler": "^20.0.4",
+    "@angular/core": "^20.0.4",
+    "@angular/platform-browser": "^20.0.4"
+  },
+  "devDependencies": {}
+}

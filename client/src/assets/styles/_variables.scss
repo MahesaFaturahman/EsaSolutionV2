@@ -1,0 +1,18 @@
+$primary-color: #3498db; // Primary color for the application
+$secondary-color: #2ecc71; // Secondary color for the application
+$accent-color: #e74c3c; // Accent color for buttons and highlights
+
+$font-stack: 'Helvetica Neue', Helvetica, Arial, sans-serif; // Font stack for the application
+$font-size-base: 16px; // Base font size
+$line-height-base: 1.5; // Base line height
+
+$border-radius: 4px; // Border radius for buttons and inputs
+$box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); // Box shadow for cards and modals
+
+$spacing-unit: 16px; // Base spacing unit for margins and paddings
+
+// Media queries
+$breakpoint-sm: 576px; // Small devices
+$breakpoint-md: 768px; // Medium devices
+$breakpoint-lg: 992px; // Large devices
+$breakpoint-xl: 1200px; // Extra large devices

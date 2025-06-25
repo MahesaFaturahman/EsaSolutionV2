@@ -1,0 +1,27 @@
+{
+  "welcome": "Selamat datang di aplikasi kami!",
+  "about": {
+    "title": "Tentang Kami",
+    "description": "Kami adalah perusahaan yang berkomitmen untuk memberikan layanan terbaik."
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "email": "Email kami: support@esa-solution.com",
+    "phone": "Telepon kami: +62 123 456 789"
+  },
+  "footer": {
+    "rights": "Hak Cipta © 2023 ESA Solution. Semua hak dilindungi."
+  },
+  "hero": {
+    "title": "Selamat datang di ESA Solution",
+    "subtitle": "Solusi terbaik untuk kebutuhan Anda."
+  },
+  "portfolio": {
+    "title": "Portofolio Kami",
+    "description": "Lihat proyek-proyek yang telah kami kerjakan."
+  },
+  "services": {
+    "title": "Layanan Kami",
+    "description": "Kami menawarkan berbagai layanan untuk memenuhi kebutuhan Anda."
+  }
+}
