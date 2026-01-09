@@ -10,10 +10,10 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@angular/common": "^20.0.4",
+    "@angular/common": "^20.3.16",
     "@angular/compiler": "^20.0.4",
-    "@angular/core": "^20.0.4",
-    "@angular/platform-browser": "^20.0.4"
+    "@angular/core": "^20.3.16",
+    "@angular/platform-browser": "^20.3.16"
   },
   "devDependencies": {}
 }
